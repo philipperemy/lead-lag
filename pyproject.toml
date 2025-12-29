@@ -13,6 +13,9 @@ tqdm = "^4.66.1"
 matplotlib = "^3.8.2"
 cython = "^3.0.8"
 
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-benchmark = "^4.0"
 
 [build-system]
 requires = ["poetry-core"]
